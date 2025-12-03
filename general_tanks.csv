@@ -1,0 +1,241 @@
+tank_id,nation,tier,type,name
+1,ussr,5,mediumTank,Т-34
+17,germany,5,mediumTank,Pz.Kpfw. IV Ausf. G
+1569,usa,7,mediumTank,T20
+8225,usa,8,AT-SPG,T28
+1297,germany,7,mediumTank,Panther I
+5457,uk,7,mediumTank,Comet
+8241,china,9,AT-SPG,WZ-111G FT
+2593,usa,9,AT-SPG,T30
+1105,uk,6,mediumTank,Cromwell
+6209,france,10,heavyTank,AMX 50 B
+6225,uk,10,heavyTank,FV215b
+6929,germany,10,heavyTank,Maus
+18961,germany,7,lightTank,Spähpanzer SP I C
+8321,european,7,heavyTank,45TP Habicha
+4369,germany,3,mediumTank,Pz.Kpfw. III
+8529,uk,8,AT-SPG,AT 15
+9553,uk,6,AT-SPG,AT 8
+23329,usa,8,heavyTank,M-III-Yoh
+2129,uk,5,lightTank,Crusader
+6145,ussr,10,heavyTank,ИС-4
+8737,usa,9,AT-SPG,T95
+16641,ussr,6,lightTank,МТ-25
+23809,ussr,9,lightTank,Объект 84
+2321,germany,6,heavyTank,VK 36.01 (H)
+9761,usa,6,lightTank,M24 Chaffee
+8193,ussr,9,AT-SPG,Объект 704
+5169,china,6,mediumTank,Type 58
+9489,germany,10,heavyTank,E 100
+10785,usa,10,heavyTank,T110E5
+897,european,8,mediumTank,P.44 Pantera
+10513,germany,8,heavyTank,VK 45.02 (P) Ausf. A
+4433,uk,9,heavyTank,Conqueror
+1921,european,5,mediumTank,Strv m/42
+6497,japan,9,heavyTank,Type 68
+10241,ussr,7,AT-SPG,СУ-100М1
+11537,germany,8,AT-SPG,Jagdpanther II
+353,japan,2,mediumTank,Chi-Ni
+5185,france,7,lightTank,AMX 13 75
+1377,japan,5,mediumTank,Type 3 Chi-Nu
+13857,usa,10,AT-SPG,T110E3
+3969,european,7,mediumTank,Leo
+1121,japan,7,mediumTank,Type 5 Chi-Ri
+14881,usa,10,heavyTank,T57 Heavy Tank
+10497,ussr,6,heavyTank,КВ-2
+14609,germany,10,mediumTank,Leopard 1
+3425,japan,9,mediumTank,Type 61
+2049,ussr,4,lightTank,А-20
+1857,france,9,lightTank,Bat.-Châtillon 25 t AP
+6017,european,8,mediumTank,TVP VTU Koncept
+14337,ussr,10,AT-SPG,Объект 263
+3153,uk,7,heavyTank,Black Prince
+289,usa,2,lightTank,M3 Stuart
+19793,uk,9,lightTank,Vickers Cruiser
+1585,china,8,mediumTank,T-34-2
+513,ussr,7,heavyTank,ИС
+5889,ussr,7,heavyTank,КВ-3
+16657,germany,8,AT-SPG,Rhm.-Borsig Waffenträger
+8065,european,6,heavyTank,40TP Habicha
+1041,germany,5,AT-SPG,StuG III Ausf. G
+4657,china,5,mediumTank,Type T-34
+6721,france,5,heavyTank,BDR G1 B
+2065,germany,1,lightTank,Pz.Kpfw. II
+6241,japan,8,heavyTank,Chi-Se
+3361,usa,5,heavyTank,T1 Heavy Tank
+20001,usa,9,lightTank,T92E1
+5953,france,2,mediumTank,AMX 38
+6753,japan,10,heavyTank,Type 71
+18433,ussr,7,lightTank,ЛТТБ
+11297,usa,8,AT-SPG,T28 Prototype
+4385,usa,8,heavyTank,T32
+2817,ussr,6,heavyTank,КВ-1С
+6977,france,7,heavyTank,AMX M4 mle. 45
+4113,germany,7,mediumTank,VK 30.02 (D)
+20753,germany,9,heavyTank,Mäuschen
+5409,usa,4,mediumTank,M7
+6705,china,2,lightTank,LT vz. 38
+5137,germany,8,heavyTank,Tiger II
+23073,usa,9,heavyTank,M-V-Yoh
+20257,usa,10,lightTank,XM551 Sheridan
+10049,france,5,AT-SPG,S35 CA
+6913,ussr,4,AT-SPG,СУ-85Б
+11073,france,9,AT-SPG,AMX 50 Foch
+769,ussr,3,lightTank,БТ-7
+9505,usa,9,heavyTank,M103
+785,germany,2,lightTank,Pz.Kpfw. 35 (t)
+7937,ussr,9,mediumTank,Т-54
+12097,france,8,AT-SPG,AMX AC mle. 48
+2865,china,8,heavyTank,WZ-110
+641,european,9,mediumTank,Prototipo Standard B
+10257,germany,9,mediumTank,E 50
+11553,usa,6,AT-SPG,M18 Hellcat
+849,uk,4,heavyTank,Matilda
+1665,european,4,mediumTank,Lago
+9985,ussr,8,AT-SPG,СУ-101
+5393,germany,5,lightTank,VK 16.02 Leopard
+2689,european,1,lightTank,Vickers Mk. F
+11009,ussr,8,heavyTank,КВ-4
+12305,germany,10,mediumTank,E 50 Ausf. M
+4929,france,8,lightTank,AMX 13 90
+4193,japan,9,AT-SPG,Ho-Ri Type II
+3713,european,6,mediumTank,Strv 74
+12033,ussr,9,AT-SPG,СУ-122-54
+17489,uk,8,AT-SPG,Charioteer
+2145,japan,3,mediumTank,Type 97 Chi-Ha
+593,uk,6,mediumTank,Sherman Firefly
+14625,usa,8,mediumTank,T69
+7985,china,8,AT-SPG,WZ-111-1G FT
+15649,usa,7,lightTank,T71
+5761,european,9,mediumTank,Škoda T 50
+2897,uk,5,heavyTank,Churchill I
+19537,uk,10,lightTank,Vickers Light 105
+16673,usa,6,lightTank,T37
+2625,france,6,heavyTank,ARL 44
+3921,uk,8,heavyTank,Caernarvon
+1025,ussr,2,lightTank,БТ-2
+16401,germany,9,AT-SPG,Waffenträger auf Pz. IV
+2353,china,1,lightTank,Vickers Mk. E Type B
+7185,germany,6,mediumTank,VK 30.01 (P)
+1057,usa,5,mediumTank,M4 Sherman
+17425,germany,4,mediumTank,Pz.Kpfw. IV Ausf. D
+3121,china,4,lightTank,M5A1 Stuart
+1809,germany,4,AT-SPG,Hetzer
+5969,uk,8,mediumTank,Centurion Mk. I
+3137,france,8,heavyTank,AMX 50 100
+18449,germany,8,lightTank,Ru 251
+865,japan,1,lightTank,Type 95 Ha-Go
+7249,uk,10,mediumTank,FV4202
+18177,ussr,8,lightTank,Т-54 обл.
+6993,uk,1,lightTank,Cruiser Mk. II
+5217,japan,7,AT-SPG,Chi-To SPG
+529,germany,7,heavyTank,Tiger I
+2561,ussr,6,mediumTank,Т-34-85
+14145,france,5,lightTank,AMX ELC bis
+3857,germany,7,AT-SPG,Jagdpanther
+7297,european,10,heavyTank,60TP Lewandowskiego
+20497,germany,8,heavyTank,VK 100.01 (P)
+5153,usa,3,lightTank,M5 Stuart
+3585,ussr,6,AT-SPG,СУ-100
+9041,uk,4,AT-SPG,Alecto
+22817,usa,10,heavyTank,M-VI-Yoh
+4609,ussr,1,lightTank,Т-26
+7201,usa,6,AT-SPG,M36 Jackson
+9793,france,4,AT-SPG,Somua SAu 40
+6657,ussr,7,mediumTank,Т-43
+10817,france,7,AT-SPG,AMX AC mle. 46
+7953,germany,9,AT-SPG,Jagdtiger
+9249,usa,7,AT-SPG,T25 AT
+24321,ussr,10,lightTank,Т-100 ЛТ
+1313,usa,6,mediumTank,M4A3E8 Sherman
+10273,usa,4,AT-SPG,M8A1
+385,european,10,mediumTank,Progetto M40 mod. 65
+10001,germany,6,lightTank,VK 28.01
+8465,germany,8,mediumTank,Panther II
+13889,france,10,AT-SPG,AMX 50 Foch (155)
+11025,germany,7,AT-SPG,Sturer Emil
+5473,japan,5,heavyTank,Mitsu 108
+2433,european,2,lightTank,10TP
+10753,ussr,9,heavyTank,СТ-I
+1409,european,6,mediumTank,P.43 bis
+3457,european,8,heavyTank,Emil I
+7729,china,6,AT-SPG,WZ-131G FT
+11777,ussr,5,heavyTank,КВ-1
+15937,france,1,mediumTank,Renault R35
+17233,uk,9,AT-SPG,FV4004 Conway
+1889,japan,6,mediumTank,Type 4 Chi-To
+321,france,3,heavyTank,D2
+4481,european,10,heavyTank,Kranvagn
+14097,germany,6,mediumTank,VK 30.01 (D)
+18257,uk,7,AT-SPG,Challenger
+15393,usa,9,mediumTank,T54E1
+5505,european,10,mediumTank,TVP T 50/51
+13825,ussr,10,mediumTank,Т-62А
+3937,japan,10,AT-SPG,Ho-Ri Type III
+1073,china,7,mediumTank,T-34-1
+52561,uk,9,AT-SPG,Tortoise
+6529,european,6,mediumTank,Škoda T 25
+801,usa,6,heavyTank,M6
+4961,japan,8,AT-SPG,Ho-Ri Type I
+2097,china,9,heavyTank,WZ-111 model 1-4
+7553,european,9,heavyTank,50TP Tyszkiewicza
+4689,uk,6,heavyTank,Churchill VII
+1825,usa,1,lightTank,M2 Light Tank
+5985,japan,7,heavyTank,Ju-To
+17953,usa,7,lightTank,M41 Walker Bulldog
+257,ussr,5,AT-SPG,СУ-85
+1553,germany,6,AT-SPG,Jagdpanzer IV
+5713,uk,9,mediumTank,Centurion Mk. 7/1
+3649,france,10,lightTank,Bat.-Châtillon 25 t
+4145,china,10,mediumTank,WZ-121
+19217,germany,10,AT-SPG,Grille 15
+3873,usa,7,heavyTank,T29
+5729,japan,6,heavyTank,Ju-Nu
+7441,germany,9,heavyTank,VK 45.02 (P) Ausf. B
+2305,ussr,7,AT-SPG,СУ-152
+6465,france,6,lightTank,AMX 12 t
+7761,uk,2,mediumTank,Cruiser Mk. III
+7809,european,8,heavyTank,53TP Markowskiego
+8785,uk,5,AT-SPG,AT 2
+5921,usa,8,mediumTank,M26 Pershing
+6945,usa,5,AT-SPG,M10 Wolverine
+23585,usa,7,heavyTank,M-VII-Yoh
+6449,china,10,AT-SPG,WZ-113G FT
+5377,ussr,8,heavyTank,ИС-3
+4353,ussr,8,mediumTank,Т-44
+7697,germany,8,AT-SPG,Ferdinand
+8993,usa,9,mediumTank,M46 Patton
+7425,ussr,8,AT-SPG,ИСУ-152
+11585,france,6,AT-SPG,ARL V39
+12049,germany,10,AT-SPG,Jagdpanzer E 100
+24065,ussr,7,lightTank,ЛТГ
+16897,ussr,10,mediumTank,Объект 140
+18209,usa,8,lightTank,T49
+4401,china,3,mediumTank,Type 2597 Chi-Ha
+58641,germany,10,heavyTank,VK 72.01 (K)
+9745,germany,9,heavyTank,E 75
+11041,usa,7,AT-SPG,T25/2
+3905,france,9,heavyTank,AMX 50 120
+3633,china,7,heavyTank,IS-2
+1153,european,7,mediumTank,P.43 ter
+10065,uk,7,AT-SPG,AT 7
+10769,germany,7,heavyTank,Tiger (P)
+2177,european,3,lightTank,14TP
+7473,china,7,AT-SPG,T-34-2G FT
+11793,germany,6,AT-SPG,Nashorn
+13089,usa,10,AT-SPG,T110E4
+11521,ussr,9,heavyTank,ИС-8
+1633,japan,4,mediumTank,Type 1 Chi-He
+14113,usa,10,mediumTank,M48 Patton
+4225,european,9,heavyTank,Emil II
+13841,germany,8,mediumTank,Indien-Panzer
+18001,uk,10,AT-SPG,FV4005
+2657,japan,8,mediumTank,STA-1
+1089,france,4,heavyTank,B1
+13569,ussr,10,AT-SPG,Объект 268
+14865,germany,9,mediumTank,Leopard Prototyp A
+3681,japan,10,mediumTank,STB-1
+7505,uk,3,mediumTank,Cruiser Mk. IV
+6273,european,7,mediumTank,Konštrukta T-34/100
+20049,uk,8,lightTank,FV301
+1841,china,9,mediumTank,WZ-120
